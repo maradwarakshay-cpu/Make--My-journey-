@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book My Journey</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='18' fill='none' stroke='%23c59a5a' stroke-width='2'/%3E%3Ctext x='20' y='27' text-anchor='middle' font-size='20' font-family='Georgia' fill='%23c59a5a'%3EB%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="#" aria-label="Book My Journey home">
+        <span class="brand-mark">B</span>
+        <span>Book My Journey</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="active" href="#discover">Discover</a>
+        <a href="#trips">Trips</a>
+        <a href="#stays">Stays</a>
+        <a href="#guides">Guides</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" type="button" aria-label="Language">US</button>
+        <button class="profile-button" type="button" aria-label="Open profile">
+          <span class="profile-dot"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="discover">
+        <div class="hero-content">
+          <p class="eyebrow">TRAVEL BEAUTIFULLY</p>
+          <h1>Find your next<br /><em>great escape</em></h1>
+          <p class="hero-copy">Handpicked journeys, remarkable stays, and unforgettable experiences.</p>
+        </div>
+
+        <form class="search-card" id="searchForm">
+          <div class="search-tabs" role="tablist" aria-label="Booking type">
+            <button class="search-tab active" type="button" role="tab" aria-selected="true" data-type="Stays">Stays</button>
+            <button class="search-tab" type="button" role="tab" aria-selected="false" data-type="Flights">Flights</button>
+            <button class="search-tab" type="button" role="tab" aria-selected="false" data-type="Experiences">Experiences</button>
+          </div>
+          <div class="search-fields">
+            <label class="field location-field">
+              <span>Where</span>
+              <input id="destination" type="text" value="Santorini, Greece" />
+            </label>
+            <label class="field">
+              <span>Check in</span>
+              <input id="checkIn" type="date" value="2026-08-14" />
+            </label>
+            <label class="field">
+              <span>Check out</span>
+              <input id="checkOut" type="date" value="2026-08-20" />
+            </label>
+            <label class="field">
+              <span>Guests</span>
+              <select id="guests">
+                <option>2 guests</option>
+                <option>1 guest</option>
+                <option>3 guests</option>
+                <option>4 guests</option>
+              </select>
+            </label>
+            <button class="search-button" type="submit" aria-label="Search">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"></circle><path d="m16 16 4 4"></path></svg>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <section class="destinations" id="trips">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">CURATED FOR YOU</p>
+            <h2>Where will you go next?</h2>
+          </div>
+          <button class="text-button" type="button">Explore all <span>→</span></button>
+        </div>
+        <div class="destination-grid">
+          <article class="destination-card large">
+            <img src="assets/santorini.svg" alt="A white sailboat on clear blue water" />
+            <div class="card-overlay">
+              <p>GREECE</p>
+              <h3>Santorini</h3>
+              <span>From $280 / night</span>
+            </div>
+          </article>
+          <article class="destination-card">
+            <img src="assets/paris.svg" alt="Eiffel Tower in Paris" />
+            <div class="card-overlay">
+              <p>FRANCE</p>
+              <h3>Paris</h3>
+              <span>From $190 / night</span>
+            </div>
+          </article>
+          <article class="destination-card">
+            <img src="assets/bali.svg" alt="Tropical beach and turquoise water" />
+            <div class="card-overlay">
+              <p>INDONESIA</p>
+              <h3>Bali</h3>
+              <span>From $145 / night</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
